@@ -1,0 +1,19 @@
+streamlit
+alembic
+python-dotenv
+psycopg2-binary
+livekit-api
+livekit
+livekit-agents
+rapidfuzz
+
+# LangGraph orchestration
+langgraph
+langchain-openai
+langchain-core
+
+# Offer letter PDF generation
+fpdf2
+
+# PDF reading (Document Q&A node)
+pypdf

@@ -1,0 +1,32 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime outputs (generated artifacts)
+outputs/offer_letters/
+outputs/analytics/
+outputs/state.json
+
+# Logs
+logs/agent.log
+logs/orchestra.log
+
+# IDE
+.vscode/
+.idea/
+*.cursor
+
+# OS
+.DS_Store
+Thumbs.db
